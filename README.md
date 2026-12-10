@@ -5,7 +5,7 @@
 **Platforms:** iOS 12+ / Android 7+ (ARKit/ARCore)  
 **AI Model:** Yazh 30K (Tamil, on-device ONNX via Barracuda). **Not trained yet:** the bundled `.onnx` files are placeholders, see [Model status](#model-status)
 
-See [NEXT_ACTION.md](./NEXT_ACTION.md) for the roadmap, **October 2026 Pilot**, and **December 2026 Launch** deliverables.
+Current state and the docs map are in [docs/README.md](./docs/README.md). Launch dates were cleared during the November 2026 replan; store launches remain founder-gated.
 
 ---
 
@@ -31,7 +31,7 @@ yazh-unity/
 ├── Assets/                    # Unity assets
 │   ├── Scenes/                # MainMenu, PetSelection, BiomeArena, SettingsMenu
 │   ├── Scripts/
-│   │   ├── AI/                # YazhInferenceEngine (ONNX Tamil inference)
+│   │   ├── AI/                # YazhInferenceManager (ONNX Tamil inference)
 │   │   ├── AR/                # ARSessionManager (ARKit/ARCore)
 │   │   ├── Audio/             # AudioSyncManager (TTS + SFX)
 │   │   ├── Core/              # GameManager, DialogueSystem, PetManager
@@ -47,22 +47,18 @@ yazh-unity/
 ├── Packages/                  # Unity package dependencies
 ├── ProjectSettings/           # Unity project settings
 │
-└── docs/                      # All documentation
-    ├── architecture/          # ARCHITECTURE.md, ARCHITECTURE_AUDIT.yz, BUILD_ENVIRONMENT.md
-    ├── security/              # SECURITY_AUDIT.md, COPPA_COMPLIANCE.md, ONNX_HASH_VERIFICATION.md
-    ├── deployment/            # DEPLOY.md, PLAY_STORE_PLAN.md, build-yazh.sh
-    ├── gameplay/              # ART_DIRECTION.md, ONBOARDING_DESIGN.md
-    ├── SETUP.md               # Development setup guide
-    ├── START_HERE.md          # Quick start for new developers
-    ├── TEAM.md                # Team roles (8 production agents)
-    ├── INDEX.md               # Documentation index
-    ├── CHECKLIST.md           # Feature checklist
-    ├── COMPLETION_SUMMARY.md  # Implementation status
-    ├── IMPLEMENTATION_COMPLETE.md
-    ├── LATENCY_BENCHMARK.md   # Performance benchmarks
-    ├── MODEL_STATUS.md        # ONNX model deployment status
-    ├── DELIVERY.md            # Delivery checklist
-    └── README.root.md         # Original README (archived)
+├── docs/                      # Current documentation — see docs/README.md
+│   ├── architecture/          # ARCHITECTURE.md, BUILD_ENVIRONMENT.md
+│   ├── security/              # SECURITY_AUDIT.md, COPPA_COMPLIANCE.md, ONNX_HASH_VERIFICATION.md
+│   ├── deployment/            # DEPLOY.md, CI_SETUP.md, PLAY_STORE_PLAN.md
+│   ├── gameplay/              # ART_DIRECTION.md, ENDLESS_RUNNER_DESIGN.md, ONBOARDING_DESIGN.md
+│   ├── SETUP.md               # Development setup guide
+│   ├── CHECKLIST.md           # Feature checklist
+│   ├── TEAM.md                # Team roles
+│   ├── LATENCY_BENCHMARK.md   # Historical benchmark (placeholder models)
+│   └── MODEL_STATUS.md        # ONNX model deployment status
+├── skills/                    # Repo-local skills index
+└── archives/                  # Dated doc digests (retired delivery snapshots)
 ```
 
 ---
@@ -82,12 +78,15 @@ See [docs/SETUP.md](docs/SETUP.md) for full setup guide.
 
 | Document | Location | Description |
 |----------|----------|-------------|
+| **Index** | [docs/README.md](docs/README.md) | Current docs map and status |
 | Architecture | [docs/architecture/](docs/architecture/) | System design, audit, build env |
 | Security | [docs/security/](docs/security/) | COPPA, ONNX verification, audit |
 | Deployment | [docs/deployment/](docs/deployment/) | Play Store, build scripts |
 | Gameplay | [docs/gameplay/](docs/gameplay/) | Art direction, onboarding |
 | Setup | [docs/SETUP.md](docs/SETUP.md) | Dev environment setup |
-| Team | [docs/TEAM.md](docs/TEAM.md) | 8 production roles |
+| Team | [docs/TEAM.md](docs/TEAM.md) | Production roles |
+| Skills | [skills/README.md](skills/README.md) | Repo-local skills index |
+| Retired snapshots | [archives/2026-11-20-docs-digest.md](archives/2026-11-20-docs-digest.md) | Pre-pivot delivery reports |
 
 ---
 
