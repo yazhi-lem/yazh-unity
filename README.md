@@ -66,6 +66,7 @@ yazh-unity/
 ## Quick Start
 
 See [docs/SETUP.md](docs/SETUP.md) for full setup guide.
+For development checks and pull requests, see the [contributor guide](CONTRIBUTING.md).
 
 1. Clone: `git clone https://github.com/yazhi-lem/yazh-unity.git`
 2. Open in Unity 6 LTS
