@@ -6,13 +6,15 @@ Scope: the agent and developer harness for changing `yazh-unity`, the Yazh XR le
 
 ## Read order
 
-1. [`README.md`](./README.md) — game overview, current project structure, model status.
-2. [`CONTRIBUTING.md`](./CONTRIBUTING.md) — Unity version, platform prerequisites, checks, CI and PR rules.
-3. [`docs/README.md`](./docs/README.md) — current docs index and rules (older snapshots live in [`archives/`](./archives)).
-4. [`docs/SETUP.md`](./docs/SETUP.md) — development environment and build steps.
-5. [`docs/MODEL_STATUS.md`](./docs/MODEL_STATUS.md) — placeholder ONNX files; no trained model yet.
-6. [`docs/security/COPPA_COMPLIANCE.md`](./docs/security/COPPA_COMPLIANCE.md) — child-safety constraints.
-7. [`skills/README.md`](./skills/README.md) — repo-local skills pointer.
+1. [`YAZHI.md`](./YAZHI.md) — identity: vision, mission, ownership, contribution, final goals.
+2. [`.yazhi/README.md`](./.yazhi/README.md) — repo-specific agent map; `.yazhi/STRUCTURE.md` is the layout standard.
+3. [`README.md`](./README.md) — game overview, current project structure, model status.
+4. [`CONTRIBUTING.md`](./CONTRIBUTING.md) — Unity version, platform prerequisites, checks, CI and PR rules.
+5. [`docs/README.md`](./docs/README.md) — current docs index and rules (older snapshots live in [`archives/`](./archives)).
+6. [`docs/SETUP.md`](./docs/SETUP.md) — development environment and build steps.
+7. [`docs/MODEL_STATUS.md`](./docs/MODEL_STATUS.md) — placeholder ONNX files; no trained model yet.
+8. [`docs/security/COPPA_COMPLIANCE.md`](./docs/security/COPPA_COMPLIANCE.md) — child-safety constraints.
+9. [`skills/README.md`](./skills/README.md) — repo-local skills pointer.
 
 ## Hard rules
 
