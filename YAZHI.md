@@ -31,6 +31,8 @@ Use the shared [`yazhi-skills`](https://github.com/yazhi-lem/yazhi-skills) workf
 
 The bundled `.onnx` files are placeholders, never present them as trained models; child-facing product rules (first name and age band only, no caste content, counsel/consent and Guard-kid gates); on-device/offline by default; follow the pinned Unity 6 LTS version and preserve `.meta`/GUID pairs; no Unity caches, signing files, credentials or large model weights in a normal PR.
 
+## Final goals
+
 1. Ship a child-safe, on-device Tamil learning pet in an XR endless runner across the five tiṇai landscapes.
 2. Replace the placeholder `.onnx` files with a real trained on-device model, honestly labelled and latency-checked.
 3. Pass the launch gates — counsel sign-off, verified parental consent and Guard-kid red-team ≥98% — before any child use.
