@@ -57,7 +57,6 @@ yazh-unity/
 │   ├── TEAM.md                # Team roles
 │   └── MODEL_STATUS.md        # ONNX model deployment status
 ├── skills/                    # Repo-local skills index
-└── archives/                  # Dated doc digests (retired delivery snapshots)
 ```
 
 ---
@@ -86,7 +85,7 @@ For development checks and pull requests, see the [contributor guide](CONTRIBUTI
 | Setup | [docs/SETUP.md](docs/SETUP.md) | Dev environment setup |
 | Team | [docs/TEAM.md](docs/TEAM.md) | Production roles |
 | Skills | [skills/README.md](skills/README.md) | Repo-local skills index |
-| Retired snapshots | [archives/2026-11-20-docs-digest.md](archives/2026-11-20-docs-digest.md) | Pre-pivot delivery reports |
+| Retired snapshots | git history | Pre-pivot delivery reports |
 
 ---
 

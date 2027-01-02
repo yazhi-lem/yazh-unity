@@ -25,13 +25,6 @@ model limitation are in [`../README.md`](../README.md); repo-local skills are in
 | [`deployment/`](deployment/) | [`DEPLOY.md`](deployment/DEPLOY.md) · [`CI_SETUP.md`](deployment/CI_SETUP.md) · [`PLAY_STORE_PLAN.md`](deployment/PLAY_STORE_PLAN.md) |
 | [`gameplay/`](gameplay/) | [`ENDLESS_RUNNER_DESIGN.md`](gameplay/ENDLESS_RUNNER_DESIGN.md) · [`ONBOARDING_DESIGN.md`](gameplay/ONBOARDING_DESIGN.md) · [`ART_DIRECTION.md`](gameplay/ART_DIRECTION.md) |
 
-## History
-
-The June/July 2026 delivery snapshots were consolidated into
-[`../archives/2026-11-20-docs-digest.md`](../archives/2026-11-20-docs-digest.md).
-They describe the pre-pivot, 7-script prototype; use this index and the README
-for current state, and git history for the full old text.
-
 ## Rules
 
 - One H1; a `Status:`/`Owner:`/`Verified:` header on new or rewritten docs.
