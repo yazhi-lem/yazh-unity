@@ -32,3 +32,6 @@ Thumbs.db
 *.env
 *.key
 *.keystore
+
+# local check.sh logs and throwaway envs
+.check/

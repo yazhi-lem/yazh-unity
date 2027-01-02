@@ -7,7 +7,7 @@ Status: current · Verified: 2027-01-02 against `main`
 1. [`YAZHI.md`](../../YAZHI.md) — identity, ownership and final goals.
 2. [`.yazhi/README.md`](../README.md) — index of `.yazhi/dev/` fragments and skills.
 3. [`README.md`](../../README.md) and [`CONTRIBUTING.md`](../../CONTRIBUTING.md) — game overview, Unity version, platform setup and checks.
-4. [`docs/README.md`](../../docs/README.md) — doc index and rules (older snapshots in [`archives/`](../../archives/)).
+4. [`docs/README.md`](../../docs/README.md) — doc index and rules.
 5. [`docs/SETUP.md`](../../docs/SETUP.md) and [`docs/MODEL_STATUS.md`](../../docs/MODEL_STATUS.md) — setup and placeholder model status.
 6. [`docs/security/COPPA_COMPLIANCE.md`](../../docs/security/COPPA_COMPLIANCE.md) — child-safety constraints.
 
@@ -26,7 +26,7 @@ Status: current · Verified: 2027-01-02 against `main`
 | `Assets/StreamingAssets/MLModels/` | Placeholder `.onnx` files (not trained models) |
 | `Packages/`, `ProjectSettings/` | Unity packages and project settings |
 | `docs/` | Setup, model status, architecture, gameplay, security, deployment |
-| `skills/`, `archives/` | Repo-local skills pointer; historical snapshots |
+| `skills/` | Repo-local skills pointer |
 
 ## Cross-repo
 

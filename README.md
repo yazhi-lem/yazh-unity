@@ -53,12 +53,8 @@ yazh-unity/
 │   ├── deployment/            # DEPLOY.md, CI_SETUP.md, PLAY_STORE_PLAN.md
 │   ├── gameplay/              # ART_DIRECTION.md, ENDLESS_RUNNER_DESIGN.md, ONBOARDING_DESIGN.md
 │   ├── SETUP.md               # Development setup guide
-│   ├── CHECKLIST.md           # Feature checklist
-│   ├── TEAM.md                # Team roles
-│   ├── LATENCY_BENCHMARK.md   # Historical benchmark (placeholder models)
 │   └── MODEL_STATUS.md        # ONNX model deployment status
 ├── skills/                    # Repo-local skills index
-└── archives/                  # Dated doc digests (retired delivery snapshots)
 ```
 
 ---
@@ -85,9 +81,8 @@ For development checks and pull requests, see the [contributor guide](CONTRIBUTI
 | Deployment | [docs/deployment/](docs/deployment/) | Play Store, build scripts |
 | Gameplay | [docs/gameplay/](docs/gameplay/) | Art direction, onboarding |
 | Setup | [docs/SETUP.md](docs/SETUP.md) | Dev environment setup |
-| Team | [docs/TEAM.md](docs/TEAM.md) | Production roles |
 | Skills | [skills/README.md](skills/README.md) | Repo-local skills index |
-| Retired snapshots | [archives/2026-11-20-docs-digest.md](archives/2026-11-20-docs-digest.md) | Pre-pivot delivery reports |
+| Retired snapshots | git history | Pre-pivot delivery reports |
 
 ---
 

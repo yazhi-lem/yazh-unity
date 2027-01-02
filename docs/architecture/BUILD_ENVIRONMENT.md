@@ -155,7 +155,7 @@ iOS CAPabilities USED:
 🔧 CI/CD PIPELINE (GitHub Actions)
 ════════════════════════════════════════════════════════════════════════════════
 
-Location: .github/workflows/build.yml (created by VAJRA)
+Location: .github/workflows/build.yml (created by maintainers)
 
 Pipeline:
   1. validate  → Project structure + C# brace check + ONNX integrity
