@@ -14,7 +14,6 @@ model limitation are in [`../README.md`](../README.md); repo-local skills are in
 | [`CONTRIBUTING.md`](../CONTRIBUTING.md) | Local setup, checks, CI and pull requests |
 | [`CHECKLIST.md`](CHECKLIST.md) | Feature checklist |
 | [`MODEL_STATUS.md`](MODEL_STATUS.md) | Placeholder ONNX files — no trained model yet |
-| [`LATENCY_BENCHMARK.md`](LATENCY_BENCHMARK.md) | ONNX latency measurements (historical, placeholder models) |
 | [`TEAM.md`](TEAM.md) | Production roles |
 
 ## By area

@@ -55,7 +55,6 @@ yazh-unity/
 │   ├── SETUP.md               # Development setup guide
 │   ├── CHECKLIST.md           # Feature checklist
 │   ├── TEAM.md                # Team roles
-│   ├── LATENCY_BENCHMARK.md   # Historical benchmark (placeholder models)
 │   └── MODEL_STATUS.md        # ONNX model deployment status
 ├── skills/                    # Repo-local skills index
 └── archives/                  # Dated doc digests (retired delivery snapshots)
